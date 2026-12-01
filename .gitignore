@@ -1,0 +1,25 @@
+# Opt in to files and folders that are intended for the public repository.
+*
+
+# Public files at the repository root.
+!/.gitignore
+!/README.md
+!/add_project_files.py
+!/manage_student_repos.py
+!/manage_team_repos.py
+
+# Public distribution payloads, including their subdirectories.
+!/project-2-files/
+!/project-2-files/**
+!/project-3-files/
+!/project-3-files/**
+!/project-4-files/
+!/project-4-files/**
+
+# Exclude CSV files at every depth, regardless of extension case.
+*.[cC][sS][vV]
+
+# The only CSV approved for publication is the root example with fictional data.
+!/exampleProjectTeams.csv
+!/exampleIndividualStudent.csv
+
